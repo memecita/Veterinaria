@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi cuenta | Veterinaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="horarios.html">Horarios</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="index.html#pagos">Pagos</a></li>
+        <li><a href="index.html#deayuda">Ayuda</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="cuenta" href="micuenta.html" aria-current="page">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Mi cuenta</h1><p>Ingresá o creá tu cuenta gratis para gestionar tus turnos.</p></div></section>
+<section class="seccion">
+  <div class="wrap layout-form solo">
+    <form class="formulario" data-ok="Listo, tus datos fueron guardados.">
+      <h2 id="titulo-cuenta">Iniciar sesión</h2>
+      <div class="campo" id="campo-nombre" hidden><label for="usuario">Nombre de la cuenta</label><input class="input-text" id="usuario" type="text" placeholder="Tu nombre" autocomplete="username"></div>
+      <div class="campo"><label for="mail">Correo</label><input class="input-text" id="mail" type="email" placeholder="Tu correo" autocomplete="email" required></div>
+      <div class="campo"><label for="clave">Contraseña</label><input class="input-text" id="clave" type="password" placeholder="Tu contraseña" autocomplete="current-password" required></div>
+      <div class="check"><input id="guardar" type="checkbox"><label for="guardar">Guardar esta contraseña</label></div>
+      <input class="boton" id="enviar-cuenta" type="submit" value="Iniciar sesión">
+      <p class="mensaje-ok" role="status"></p>
+      <p class="alternar"><span id="texto-alternar">¿Todavía no tenés cuenta?</span> <button type="button" id="alternar">Registrate gratis</button></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap pie">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="horarios.html">Horarios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Veterinaria, Berazategui. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

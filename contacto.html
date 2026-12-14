@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto | Veterinaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="horarios.html">Horarios</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="index.html#pagos">Pagos</a></li>
+        <li><a href="index.html#deayuda">Ayuda</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        <li><a class="cuenta" href="micuenta.html">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Contacto</h1><p>Contanos qué necesita tu mascota y te respondemos a la brevedad.</p></div></section>
+<section class="seccion">
+  <div class="wrap layout-form">
+    <form class="formulario" data-ok="¡Gracias! Recibimos tu mensaje y te vamos a responder pronto.">
+      <h2>Enviá tu consulta</h2>
+      <div class="fila">
+        <div class="campo"><label for="nombre">Nombre</label><input class="input-text" id="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required></div>
+        <div class="campo"><label for="telefono">Teléfono</label><input class="input-text" id="telefono" type="tel" placeholder="Tu teléfono" autocomplete="tel"></div>
+      </div>
+      <div class="campo"><label for="correo">Correo</label><input class="input-text" id="correo" type="email" placeholder="Tu correo" autocomplete="email" required></div>
+      <div class="campo"><label for="mensaje">Mensaje</label><textarea class="input-text" id="mensaje" placeholder="Escribí tu mensaje" required></textarea></div>
+      <input class="boton" type="submit" value="Enviar mensaje">
+      <p class="mensaje-ok" role="status"></p>
+    </form>
+    <aside class="lateral">
+      <h3>Dónde estamos</h3>
+      <p>Berazategui, Buenos Aires.</p>
+      <h3>¿Es una urgencia?</h3>
+      <p>Revisá los turnos disponibles en <a href="horarios.html">Horarios</a>.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap pie">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="horarios.html">Horarios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Veterinaria, Berazategui. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

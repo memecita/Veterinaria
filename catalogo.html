@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo | Veterinaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="horarios.html">Horarios</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a href="index.html#pagos">Pagos</a></li>
+        <li><a href="index.html#deayuda">Ayuda</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="cuenta" href="micuenta.html">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Catálogo</h1><p>Accesorios y medicamentos para tu mascota. Consultá disponibilidad antes de comprar.</p></div></section>
+<div class="cinta" aria-hidden="true"><div><span>Productos más destacados</span><span>Productos más destacados</span><span>Productos más destacados</span><span>Productos más destacados</span><span>Productos más destacados</span><span>Productos más destacados</span><span>Productos más destacados</span><span>Productos más destacados</span></div></div>
+<section class="seccion">
+  <div class="wrap">
+    <div class="productos">
+      <article class="producto" data-nombre="Abrigo Raphael Talles de 1 a 7, cualquier edad" data-precio="21000"><img src="abrigo.png" alt="Abrigo Raphael Talles de 1 a 7, cualquier edad" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Abrigo Raphael Talles de 1 a 7, cualquier edad</h3><p class="producto-precio">$21.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Alfombra de peluche, marrón y azul" data-precio="15000"><img src="alfombra.png" alt="Alfombra de peluche, marrón y azul" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Alfombra de peluche, marrón y azul</h3><p class="producto-precio">$15.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Colchón suave de peluche para perro o gato" data-precio="12000"><img src="colchonetz.png" alt="Colchón suave de peluche para perro o gato" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Colchón suave de peluche para perro o gato</h3><p class="producto-precio">$12.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Cortauñas para perro o gato, rosa y marrón" data-precio="9000"><img src="cortauñas.png" alt="Cortauñas para perro o gato, rosa y marrón" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Cortauñas para perro o gato, rosa y marrón</h3><p class="producto-precio">$9.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Amoxicilina para perros, contra infecciones" data-precio="8000"><img src="amoxilina.jpg" alt="Amoxicilina para perros, contra infecciones" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Amoxicilina para perros, contra infecciones</h3><p class="producto-precio">$8.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Chemovet pipeta para perros, contra pulgas" data-precio="10000"><img src="chemovet pipeta.png" alt="Chemovet pipeta para perros, contra pulgas" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Chemovet pipeta para perros, contra pulgas</h3><p class="producto-precio">$10.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Chemovet pipeta para gatos, contra pulgas" data-precio="10000"><img src="pipeta gatos.png" alt="Chemovet pipeta para gatos, contra pulgas" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Chemovet pipeta para gatos, contra pulgas</h3><p class="producto-precio">$10.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+      <article class="producto" data-nombre="Set sanitario y de cuidado para perro o gato, azul, rosa y negro" data-precio="35000"><img src="setperrosgatos.jpg" alt="Set sanitario y de cuidado para perro o gato, azul, rosa y negro" loading="lazy"><div class="producto-cuerpo"><h3 class="producto-nombre">Set sanitario y de cuidado para perro o gato, azul, rosa y negro</h3><p class="producto-precio">$35.000</p><button class="boton" type="button" data-agregar>Comprar</button></div></article>
+    </div>
+  </div>
+</section>
+
+<button class="carrito-btn" type="button" id="abrir-carrito" aria-controls="carrito">Mi pedido <span id="carrito-cant">0</span></button>
+<div class="velo" id="velo" hidden></div>
+<aside class="carrito" id="carrito" role="dialog" aria-modal="true" aria-labelledby="carrito-titulo" aria-hidden="true">
+  <div class="carrito-cabecera">
+    <h2 id="carrito-titulo">Tu pedido</h2>
+    <button class="carrito-cerrar" type="button" id="cerrar-carrito" aria-label="Cerrar pedido">&times;</button>
+  </div>
+  <div class="carrito-cuerpo">
+    <div class="recibo">
+      <p class="recibo-titulo">Veterinaria <span id="recibo-fecha"></span></p>
+      <p id="pedido-vacio" class="recibo-vacio">Todavía no agregaste productos. Tocá "Comprar" en el que quieras.</p>
+      <ul id="lista-pedido"></ul>
+      <p class="recibo-total">Total <strong id="pedido-total">$0</strong></p>
+    </div>
+    <div class="campo"><label for="pedido-nombre">Tu nombre (opcional)</label><input class="input-text" id="pedido-nombre" type="text" placeholder="Para identificar tu pedido" autocomplete="name"></div>
+    <div class="campo"><label for="pedido-nota">Aclaraciones (opcional)</label><textarea class="input-text" id="pedido-nota" rows="2" placeholder="Talle, color, retiro o envío"></textarea></div>
+  </div>
+  <div class="carrito-pie">
+    <p class="wsp-texto">Comunicate con nosotros por WhatsApp</p>
+    <a class="boton wsp" id="enviar-wsp" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
+    <button class="vaciar" type="button" id="vaciar-pedido">Vaciar pedido</button>
+  </div>
+</aside>
+</main>
+<footer>
+  <div class="wrap pie">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="horarios.html">Horarios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Veterinaria, Berazategui. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

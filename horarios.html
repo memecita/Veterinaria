@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horarios | Veterinaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="horarios.html" aria-current="page">Horarios</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="index.html#pagos">Pagos</a></li>
+        <li><a href="index.html#deayuda">Ayuda</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="cuenta" href="micuenta.html">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Horarios</h1><p>Nuestros horarios varían según el servicio, de lunes a viernes y también los fines de semana.</p></div></section>
+<section class="seccion">
+  <div class="wrap">
+    <table class="tabla-horarios">
+      <thead><tr><th scope="col">Servicio</th><th scope="col">Días</th><th scope="col">Horario</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Turnos para consultas</th><td data-label="Días">Todos los días</td><td class="hora" data-label="Horario">08:00 a 12:00</td></tr>
+        <tr><th scope="row">Vacunación antirrábica y enfermedades animales</th><td data-label="Días">Lunes a viernes</td><td class="hora" data-label="Horario">08:00 a 18:00</td></tr>
+        <tr><th scope="row">Turnos para castración y cirugía</th><td data-label="Días">Lunes a domingo</td><td class="hora" data-label="Horario">08:00 a 23:30</td></tr>
+        <tr><th scope="row">Atención por mordeduras</th><td data-label="Días">Martes y miércoles</td><td class="hora" data-label="Horario">08:00 a 14:00</td></tr>
+        <tr><th scope="row">Desparasitación</th><td data-label="Días">Jueves a domingo</td><td class="hora" data-label="Horario">08:00 a 14:00</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">La desparasitación se hace con turno y con los datos del animal.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap pie">
+    <a class="logo" href="index.html">Veterinaria</a>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="horarios.html">Horarios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Veterinaria, Berazategui. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
